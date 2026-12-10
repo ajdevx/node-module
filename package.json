@@ -1,0 +1,20 @@
+{
+  "name": "node-module",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ajdevx/node-module#readme",
+  "bugs": {
+    "url": "https://github.com/ajdevx/node-module/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajdevx/node-module.git"
+  },
+  "license": "ISC",
+  "author": "anurag",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
