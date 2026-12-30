@@ -16,8 +16,9 @@ export function createApp() {
                         parsers.set(socket, parser);
                 }
 
-                let request = parser(chunk);
-                if(request!== null){
+               const requests = parser(chunk);
+
+                for (const request of requests) {
                     console.log(request);
                 }
         });
