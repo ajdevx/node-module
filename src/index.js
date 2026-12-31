@@ -1,6 +1,7 @@
 
 import { createServer } from "./server.js";
 import { createParser } from "./http/parser.js";
+import { sendResponse }  from "./response.js";
 
 // TODO 1: Create and export the main application function.
 
@@ -20,6 +21,7 @@ export function createApp() {
 
                 for (const request of requests) {
                     console.log(request);
+                    sendResponse(socket,"hellow from server");
                 }
         });
 
